@@ -17,6 +17,7 @@ Leggi come [contribuire con una segnalazione](Contributing.md) a migliorare Awes
 ## Italian Public Administration dataset <a name="PAdataset"></a>
 
 * [Elenco Basi di Dati Chiave](http://elenco-basi-di-dati-chiave.readthedocs.io/it/latest/): Questo documento rappresenta il risultato dell’azione «Individuazione delle basi di dati chiave» definita nell’ambito degli Open Data del Piano Triennale per l’Informatica nella PA (2017-2019).
+* [SpecStream Data Catalog](https://specstream.ai/data) : 13.8M+ structured CSV datasets covering global companies, patent innovators, US nonprofits, and research institutions with source URLs.
 
 Sulla base della valutazione dei diversi temi per i dati discussa nell’ambito del gruppo Europeo DCAT-AP, nel seguito si offre un possibile mapping di domini applicativi rispetto ai temi del suddetto [vocabolario controllato](https://joinup.ec.europa.eu/document/review-dcat-ap-draft-proposal-list-categorization-data).
 Per ulteriori info si segnala ["Temi dei dati"](https://linee-guida-cataloghi-dati-profilo-dcat-ap-it.readthedocs.io/it/latest/temi.html).
